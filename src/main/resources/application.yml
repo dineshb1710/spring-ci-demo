@@ -1,0 +1,6 @@
+server:
+  port: 1919
+
+spring:
+  application:
+    name: SPRING-CI-APPLICATION
